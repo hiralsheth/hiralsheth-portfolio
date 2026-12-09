@@ -1,0 +1,15 @@
+ID,Amount,Revenue,Registration,Statements,Audited,Expected,Actual,Status
+TC01,249999,120000,Yes,Yes,No,Accept,,Not executed
+TC02,250000,120000,Yes,Yes,No,Accept,,Not executed
+TC03,250001,120000,Yes,Yes,Yes,Accept,,Not executed
+TC04,0,120000,Yes,Yes,No,Reject,,Not executed
+TC05,1000001,120000,Yes,Yes,Yes,Reject,,Not executed
+TC06,250000,0,Yes,Yes,No,Reject,,Not executed
+TC07,250000.5,120000,Yes,Yes,No,Reject,,Not executed
+TC08,250000,120000,No,Yes,No,Reject,,Not executed
+TC09,250000,120000,Yes,No,No,Reject,,Not executed
+TC10,250001,120000,Yes,Yes,No,Reject,,Not executed
+TC11,1000000,120000,Yes,Yes,Yes,Accept,,Not executed
+TC12,250001 after 250000,120000,Yes,Yes,No,Reject until audited checked,,Not executed
+TC13,250000 after 250001,120000,Yes,Yes,No,Accept,,Not executed
+TC14,Reset,Default,No,No,No,Clear feedback and checklist,,Not executed

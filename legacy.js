@@ -1,0 +1,1 @@
+location.replace(location.hash==='#api'?'lab-api.html':location.hash==='#sql'?'lab-sql.html':'lab.html');

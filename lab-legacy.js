@@ -1,0 +1,1 @@
+if(['#lending','#bugs','#a11y','#bsa','#api','#sql'].includes(location.hash))location.replace('lab-'+location.hash.slice(1)+'.html');

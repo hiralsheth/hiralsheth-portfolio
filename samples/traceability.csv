@@ -1,0 +1,6 @@
+Requirement,Description,Test IDs,Status
+L-01,Amount 1 to 1000000 and positive whole revenue,TC01 TC02 TC03 TC04 TC05 TC06 TC07,Not executed
+L-02,Standard documents always required,TC08 TC09,Not executed
+L-03,Audited statements above 250000,TC03 TC10 TC11,Not executed
+L-04,Checklist updates after amount changes,TC12 TC13,Not executed
+L-05,Reset clears state,TC14,Not executed
